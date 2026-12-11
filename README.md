@@ -1,3 +1,11 @@
+# Live Deployment
+
+**Base URL:** https://weather-api-wrapper-amber.vercel.app/
+
+**Health Check:** https://weather-api-wrapper-amber.vercel.app/health
+
+**Sample Weather Endpoint:** https://weather-api-wrapper-amber.vercel.app/weather/Jakarta
+
 # Weather API Wrapper Service
 
 REST API berbasis Node.js dan Express.js yang terintegrasi dengan Visual Crossing Weather API. Aplikasi ini mengambil data cuaca berdasarkan nama kota, melakukan transformasi data menjadi JSON sederhana, serta menggunakan Redis untuk caching dan Express Rate Limit untuk membatasi jumlah request.
