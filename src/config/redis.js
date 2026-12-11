@@ -2,7 +2,7 @@ const { createClient } = require("redis");
 const config = require("./config");
 
 const client = createClient({
-  url: config.redisUrl
+  url: config.redisUrl,
 });
 
 client.on("error", (err) => {
@@ -21,5 +21,5 @@ const redisReady = client.connect().catch((err) => {
 
 module.exports = {
   client,
-  redisReady
+  redisReady,
 };
